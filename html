@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nocturna Apparel | Moda Gótica & Alternativa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="hero">
+        <div class="top-bar">
+            <button id="btn-abrir-carrinho" class="btn-carrinho" aria-label="Abrir carrinho de compras">
+                🛒 Carrinho (<span id="contador-carrinho">0</span>)
+            </button>
+        </div>
+        <h1>𝕹𝖔𝖈𝖙𝖚𝖗𝖓𝖆 𝕬𝖕𝖕𝖆𝖗𝖊𝖑</h1>
+        <p>Camisas exclusivas & estética sombria</p>
+
+
+        <div class="controles-busca">
+            <label for="campo-busca" class="sr-only">Pesquisar camisa</label>
+            <input type="text" id="campo-busca" placeholder="Pesquisar camisa por nome...">
+            
+            <label for="filtro-categoria" class="sr-only">Filtrar por estilo</label>
+            <select id="filtro-categoria">
+                <option value="todas">Todos os estilos</option>
+                <option value="oversized">Oversized</option>
+                <option value="vintage">Vintage</option>
+                <option value="RPG">RPG</option>
+            </select>
+        </div>
+    </header>
+
+    <main id="colecao" class="vitrine">
+        <article class="produto-card" data-categoria="oversized">
+            <div class="produto-img">
+                <img src="https://http2.mlstatic.com/D_Q_NP_681232-MLB112317702629_052026-F-camiseta-banda-alternativa-sleep-token-dark-gotica-rosas.webp" alt="Camiseta Banda Alternativa Sleep Token Dark Gótica Rosas">
+            </div>
+            <h2 class="produto-titulo">Camiseta Banda Alternativa</h2>
+            <p class="produto-desc">Algodão 100% penteado, modelagem ampla com estampa em silk escuro.</p>
+            <p class="produto-preco" data-preco="119.90">R$ 119,90</p>
+            <button class="btn-principal btn-comprar" data-nome="Camisa Oversized Catedral" data-preco="119.90">Adicionar ao Carrinho</button>
+        </article>
+
+
+        <article class="produto-card" data-categoria="vintage">
+            <div class="produto-img">
+                <img src="https://http2.mlstatic.com/D_Q_NP_747949-CBT115068148237_072026-F-camiseta-lavada-vintage-de-desenho-animado-gotico-romwe-uni.webp" alt="Camiseta Lavada Vintage De Desenho Animado Gótico, Romwe Uni">
+            </div>
+            <h2 class="produto-titulo">Camiseta Lavada Vintage De Desenho Animado Gótico, Romwe Uni</h2>
+            <p class="produto-desc">Camiseta Lavada Vintage De Desenho Animado Gótico</p>
+            <p class="produto-preco" data-preco="139.90">R$ 139,90</p>
+            <button class="btn-principal btn-comprar" data-nome="Camisa Vitoriana Renda" data-preco="139.90">Adicionar ao Carrinho</button>
+        </article>
+
+        <article class="produto-card" data-categoria="vintage">
+            <div class="produto-img">
+                <img src="https://http2.mlstatic.com/D_Q_NP_710716-CBT103435619165_012026-F-camiseta-gotica-vintage-morcego-vampiro-unissex-emo.webp" alt="Camisa preta estampa Morcego Vintage">
+            </div>
+            <h2 class="produto-titulo">Camisa Morcego Vintage</h2>
+            <p class="produto-desc">Lavagem estonada estilo pós-punk clássico dos anos 80.</p>
+            <p class="produto-preco" data-preco="109.90">R$ 109,90</p>
+            <button class="btn-principal btn-comprar" data-nome="Camisa Morcego Vintage" data-preco="109.90">Adicionar ao Carrinho</button>
+        </article>
+
+
+        <article class="produto-card" data-categoria="oversized">
+            <div class="produto-img">
+                <img src="https://http2.mlstatic.com/D_Q_NP_804140-CBT112752167622_062026-F-camisa-oversized-estonada-acid-preta-gotica-anjo.webp" alt="Camisa Oversized Estonada Acid Preta Gótica Anjo">
+            </div>
+            <h2 class="produto-titulo">Camisa Oversized Estonada Acid Preta Gótica Anjo</h2>
+            <p class="produto-desc">Estampa Acid Preta Gótica Anjo.</p>
+            <p class="produto-preco" data-preco="124.90">R$ 124,90</p>
+            <button class="btn-principal btn-comprar" data-nome="Camisa Eclipse Lunar" data-preco="124.90">Adicionar ao Carrinho</button>
+        </article>
+
+
+        <article class="produto-card" data-categoria="vintage">
+            <div class="produto-img">
+                <img src="https://static.wixstatic.com/media/c73e78_3e4d89b9d23f4bc7a20f32273165c595~mv2.avif/v1/fill/w_623,h_623,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/c73e78_3e4d89b9d23f4bc7a20f32273165c595~mv2.avif" alt="Camisa preta estampa Nosferatu">
+            </div>
+            <h2 class="produto-titulo">Camisa Nosferatu Sombra</h2>
+            <p class="produto-desc">Homenagem ao expressionismo alemão em malha pesada.</p>
+            <p class="produto-preco" data-preco="114.90">R$ 114,90</p>
+            <button class="btn-principal btn-comprar" data-nome="Camisa Nosferatu Sombra" data-preco="114.90">Adicionar ao Carrinho</button>
+        </article>
+
+        <article class="produto-card" data-categoria="RPG">
+            <div class="produto-img">
+                <img src="https://down-br.img.susercontent.com/file/sg-11134201-820nv-mno74ykkpypy09" alt="Camisa preta Franco hexatombe">
+            </div>
+            <h2 class="produto-titulo">Camisa Franco hexatombe</h2>
+            <p class="produto-desc">Ilustração exclusiva inspirada na poesia sombria clássica.</p>
+            <p class="produto-preco" data-preco="129.90">R$ 129,90</p>
+            <button class="btn-principal btn-comprar" data-nome="Camisa Franco hexatombe" data-preco="129.90">Adicionar ao Carrinho</button>
+        </article>
+    </main>
+
+    <p id="mensagem-vazia" class="mensagem-vazia" hidden>Nenhuma camisa encontrada para esta busca.</p>
+    <aside id="modal-carrinho" class="carrinho-sidebar" aria-hidden="true">
+        <div class="carrinho-header">
+            <h2>Seu Carrinho</h2>
+            <button id="btn-fechar-carrinho" aria-label="Fechar carrinho">✖</button>
+        </div>
+
+        <ul id="lista-carrinho" class="lista-carrinho"></ul>
+
+        <div class="cupom-box">
+            <label for="input-cupom">Cupom de Desconto:</label>
+            <div class="cupom-input-group">
+                <input type="text" id="input-cupom" placeholder="Ex: NOCTURNA10">
+                <button id="btn-aplicar-cupom" type="button">Aplicar</button>
+            </div>
+            <small id="feedback-cupom"></small>
+        </div>
+
+        <div class="carrinho-footer">
+            <p>Subtotal: <span id="subtotal-carrinho">R$ 0,00</span></p>
+            <p>Desconto: <span id="desconto-carrinho">R$ 0,00</span></p>
+            <p class="total-destaque">Total: <span id="total-carrinho">R$ 0,00</span></p>
+            <button id="btn-finalizar" class="btn-principal btn-full">Finalizar Pedido</button>
+        </div>
+    </aside>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+<!--label identifica o que o usuario deve preencher ou selecionar.
+article é tipo uma div ela avisa o navegador e ao google que tudo o que esta li dentro  pertence a um unico produto.-->
